@@ -2,5 +2,6 @@
 
 void UART_Driver_Init(void)
 {
-    // TODO: Configure UART peripheral
+    // TODO: Implement STM32 HAL UART peripheral initialization.
+    // Hardware initialization is not implemented yet.
 }
